@@ -1,0 +1,31 @@
+.employee-card {
+    -fx-padding: 16;
+    -fx-spacing: 8;
+    -fx-background-color: #f2f6fc;
+    -fx-background-radius: 12;
+    -fx-border-color: #c9d7eb;
+    -fx-border-radius: 12;
+}
+
+.employee-card:hover {
+    -fx-background-color: #e6efff;
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.employee-card .button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.employee-card .delete-button {
+    -fx-background-color: #dc2626;
+}
+
+/* Карточка с незаполненным отделом */
+.employee-card.no-department {
+    -fx-border-color: #f59e0b;
+}

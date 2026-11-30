@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<fx:root type="VBox" spacing="8"
+         xmlns:fx="http://javafx.com/fxml"
+         styleClass="employee-card">
+    <children>
+        <Label fx:id="nameLabel" styleClass="card-title"/>
+        <Label fx:id="positionLabel"/>
+        <Label fx:id="departmentLabel"/>
+        <HBox spacing="8">
+            <children>
+                <Button text="Подробнее" onAction="#handleDetails"/>
+                <Button text="Удалить" styleClass="delete-button" onAction="#handleDelete"/>
+            </children>
+        </HBox>
+    </children>
+</fx:root>
