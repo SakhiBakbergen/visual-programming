@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml" spacing="8" prefWidth="340" fx:controller="kz.atu.app.controller.FormController">
+  <padding><Insets topRightBottomLeft="16"/></padding>
+  <Label text="ФИО"/><TextField fx:id="nameField"/>
+  <Label text="Группа"/><TextField fx:id="groupField"/>
+  <Label text="Курс"/><ComboBox fx:id="courseBox"/>
+  <Label text="GPA (0–4)"/><TextField fx:id="gpaField"/>
+  <Label fx:id="errorLabel" styleClass="error" wrapText="true" minHeight="36"/>
+  <HBox spacing="8">
+    <Button text="Сохранить" defaultButton="true" onAction="#onSave"/>
+    <Button text="Отмена" cancelButton="true" onAction="#onCancel"/>
+  </HBox>
+</VBox>
